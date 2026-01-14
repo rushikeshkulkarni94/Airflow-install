@@ -1,0 +1,13 @@
+{"timestamp":"2025-12-30T14:05:58.233684Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-30T14:05:58.234128Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/api_to_csv.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-30T14:05:58.237349Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/api_to_csv.py","lineno":5,"logger":"py.warnings"}
+{"timestamp":"2025-12-30T14:05:58.237395Z","level":"warning","event":"The `airflow.utils.timezone.utcnow` attribute is deprecated. Please use `'airflow.sdk.timezone.utcnow'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/api_to_csv.py","lineno":56,"logger":"py.warnings"}
+{"timestamp":"2025-12-30T14:05:58.248741Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.248833Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.248879Z","level":"info","event":"Current task name:save_csv_task","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.248914Z","level":"info","event":"Dag name:api_to_csv_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.260874Z","level":"info","event":"Data successfully saved to /opt/airflow/dags/csv_output/users_data_2025-12-30.csv","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.261060Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":217}
+{"timestamp":"2025-12-30T14:05:58.268043Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.268409Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-30T14:05:58.268541Z","level":"info","event":"Task operator:<Task(PythonOperator): save_csv_task>","logger":"task.stdout"}
